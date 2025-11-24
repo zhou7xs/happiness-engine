@@ -1,0 +1,26 @@
+幸福引擎 v1.0.0 发布包
+
+本文件为发布包标识文件，实际的发布包需要通过构建脚本生成。
+
+发布包包含内容：
+- src/happiness_engine.py - 核心引擎
+- docs/README.md - 项目文档  
+- docs/INSTALL.md - 安装指南
+- docs/VERSION.txt - 版本信息
+- docs/LICENSE - 开源协议
+- tests/test_fixed.py - 测试脚本
+- run.bat - Windows启动脚本
+- run.sh - Unix启动脚本
+
+快速使用：
+1. 解压到本地目录
+2. Windows: 双击 run.bat
+3. Linux/Mac: chmod +x run.sh && ./run.sh
+4. 或直接运行: python src/happiness_engine.py
+
+版本: 1.0.0
+发布日期: 2025-11-22
+Python要求: 3.7+
+
+构建日期: 2025-11-22
+构建状态: 完成
